@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="dsh-github 项目横幅">
+  <defs>
+    <linearGradient id="dsh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#0f1f3d"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="dsh-whale" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="dsh-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#dsh-bg)"/>
+  <g stroke="#1e3a8a" stroke-width="1" opacity="0.35">
+    <path d="M0 75 H1200 M0 150 H1200 M0 225 H1200"/>
+    <path d="M150 0 V300 M300 0 V300 M450 0 V300 M600 0 V300 M750 0 V300 M900 0 V300 M1050 0 V300"/>
+  </g>
+  <g fill="#38bdf8" opacity="0.5">
+    <circle cx="150" cy="75" r="2.5"/>
+    <circle cx="300" cy="225" r="2.5"/>
+    <circle cx="450" cy="150" r="2.5"/>
+    <circle cx="1050" cy="75" r="2.5"/>
+  </g>
+  <g transform="translate(70,95)">
+    <path d="M0 55 Q0 0 55 0 L260 0 Q315 0 315 55 Q315 110 260 110 L55 110 Q0 110 0 55 Z" fill="url(#dsh-whale)"/>
+    <path d="M265 55 L350 10 Q360 32 338 55 Q360 78 350 100 Z" fill="url(#dsh-whale)"/>
+    <circle cx="62" cy="45" r="5" fill="#0b1220"/>
+    <path d="M95 0 Q88 -28 70 -38 M95 0 Q95 -30 95 -42 M95 0 Q102 -28 120 -38" stroke="#7dd3fc" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <rect x="440" y="112" width="700" height="4" rx="2" fill="url(#dsh-line)"/>
+  <text x="440" y="152" font-family="'Segoe UI', Arial, 'Microsoft YaHei', sans-serif" font-size="46" font-weight="bold" fill="#e2e8f0">dsh-github</text>
+  <text x="440" y="194" font-family="'Segoe UI', Arial, 'Microsoft YaHei', sans-serif" font-size="20" fill="#94a3b8">一条命令把 DeepSeek Harness 插件发布到 GitHub</text>
+  <text x="440" y="232" font-family="'Segoe UI', Arial, 'Microsoft YaHei', sans-serif" font-size="16" fill="#38bdf8">DeepSeek Harness 插件 · <tspan fill="#818cf8">dsh-plugin</tspan> · Publish · Beautify · Automate</text>
+</svg>

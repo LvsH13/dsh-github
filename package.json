@@ -1,0 +1,41 @@
+{
+  "name": "dsh-github",
+  "version": "1.1.1",
+  "description": "GitPub: publish local plugins to GitHub from the DSH Settings page — creates a dedicated AI session that uploads the plugin source, adds the dsh-plugin topic, and designs a bilingual README; later fixes and beautification happen in that session.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "github",
+    "publish",
+    "readme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LvsH13/dsh-github.git"
+  },
+  "homepage": "https://github.com/LvsH13/dsh-github",
+  "bugs": {
+    "url": "https://github.com/LvsH13/dsh-github/issues"
+  },
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "license": "MIT"
+}
