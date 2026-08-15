@@ -1,8 +1,6 @@
 <div align="center" style="background-color:#0b1220; border:1px solid #1e3a8a; border-radius:16px; padding:28px 20px;">
 
-<img src="assets/icons/whale.svg" width="48" height="48" alt="dsh whale" />
-
-# dsh-github
+# Dsh-Github
 
 [中文](./README.md) | [**English**] | [dsh-plugin topic](https://github.com/topics/dsh-plugin)
 
